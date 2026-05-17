@@ -1,0 +1,20 @@
+Rapid positioning: G00
+Interpolation types: G01, G02, G03, G06
+Selection of the reference plane for follow-on commands: G17, G18, G19
+Tool offset: G40, G41, G42, G43, G44
+Zero offsets: G53 - G59
+Uni-directional position: G60
+Exact stop mode: G61
+Description of the process: G80 - G89
+Dimensions: G90, G91
+
+G91 ;Relative positionning
+G90 ;Absolute positionning
+
+Feed rates: G93, G94, G95
+Spindle rotation speed: G96, G97
+Wait time: G04
+Increment or decrement speed: G08, G09
+Thread (inner and outer) specifications: G63
+Set Work Coordinate Systems Shift Value: G9
+(https://www.xometry.com/resources/machining/what-is-g-code/#:~:text=G%2Dcode%20can%20control%20machine,%2C%20spindles%2C%20and%20coolant%20pumps.)
